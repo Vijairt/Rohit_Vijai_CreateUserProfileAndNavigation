@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:pm="clr-namespace:Rohit_Vijai_CreateUserProfileAndNavigation.PageModels"
+             x:Class="Rohit_Vijai_CreateUserProfileAndNavigation.Pages.ProfilePage"
+             x:DataType="pm:ProfilePageModel"
+             Title="Profile"
+             Shell.NavBarIsVisible="False">
+
+    <VerticalStackLayout Spacing="20" Padding="30" VerticalOptions="Center">
+
+        <Label Text="Signup Successful!"
+               FontSize="28"
+               FontAttributes="Bold"
+               TextColor="Green"
+               HorizontalOptions="Center" />
+
+        <Label Text="Your profile details:"
+               FontSize="16"
+               HorizontalOptions="Center" />
+
+        <Border Padding="20"
+                StrokeShape="RoundRectangle 10"
+                Stroke="LightGray"
+                StrokeThickness="1">
+            <Border.Shadow>
+                <Shadow Brush="Gray" Offset="2,2" Radius="4" Opacity="0.3" />
+            </Border.Shadow>
+            <VerticalStackLayout Spacing="15">
+                <HorizontalStackLayout Spacing="5">
+                    <Label Text="Username:"
+                           FontSize="16"
+                           FontAttributes="Bold" />
+                    <Label Text="{Binding Username}"
+                           FontSize="16" />
+                </HorizontalStackLayout>
+                <HorizontalStackLayout Spacing="5">
+                    <Label Text="Email:"
+                           FontSize="16"
+                           FontAttributes="Bold" />
+                    <Label Text="{Binding Email}"
+                           FontSize="16" />
+                </HorizontalStackLayout>
+            </VerticalStackLayout>
+        </Border>
+
+        <Button Text="Sign Out"
+                Command="{Binding SignOutCommand}"
+                BackgroundColor="Red"
+                TextColor="White"
+                Margin="0,10,0,0" />
+
+    </VerticalStackLayout>
+
+</ContentPage>

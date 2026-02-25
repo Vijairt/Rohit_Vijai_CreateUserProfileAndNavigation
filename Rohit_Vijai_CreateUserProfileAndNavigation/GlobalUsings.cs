@@ -1,0 +1,6 @@
+global using Fonts;
+global using Rohit_Vijai_CreateUserProfileAndNavigation.Data;
+global using Rohit_Vijai_CreateUserProfileAndNavigation.PageModels;
+global using Rohit_Vijai_CreateUserProfileAndNavigation.Pages;
+global using Rohit_Vijai_CreateUserProfileAndNavigation.Services;
+global using Rohit_Vijai_CreateUserProfileAndNavigation.Utilities;
